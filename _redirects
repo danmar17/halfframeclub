@@ -10,10 +10,52 @@
 # Legacy Weebly journal URLs -> closest modern equivalent.
 # These were confirmed 404ing rather than redirecting, so any ranking
 # history they carried was being lost instead of transferred.
-/journal/my-olympus-pen-f-review-by-tobias-eriksson /oympus-pen-f 301
-/journal/canon-demi-c-review-a-personal-take-by-tobias-eriksson /canondemi 301
+/journal/my-olympus-pen-f-review-by-tobias-eriksson /tobias-pen-f 301
+/journal/canon-demi-c-review-a-personal-take-by-tobias-eriksson /tobias-canon-demi-c 301
+/journal/guide-to-olympus-pen-half-frame-cameras /olympushalfframes-938779 301
+/journal/serie-censurados-by-pascuela-hernandez /journal-posts/serie-censurados 301
 /journal/archives/* /journal 301
 /journal/category/* /journal 301
+/journal/* /journal 301
+
+# Legacy Weebly featured-artist URLs -> new /artists/ pages.
+# Found 404ing via the Wayback Machine's index of the old site.
+/artistofthemonth/featured-artist-brian-macalister /artists/brian-macalister 301
+/artistofthemonth/featured-artist-gabe-vega /artists/gabe-vega 301
+/artistofthemonth/featured-artist-mike-dinsmore /artists/mike-dinsmore 301
+/artistofthemonth/featured-artist-pascuela-hernandez /artists/pascuela-hernandez 301
+/artistofthemonth/featured-artist-philip-antonopoulos /artists/philip-antonopoulos 301
+/artistofthemonth/featured-artist-sarah-prins /artists/sarah-prins 301
+/artistofthemonth/featured-artist-sebastian-binder /artists/sebastian-binder 301
+/artistofthemonth/featured-artist-tony-munoz /artists/tony-munoz 301
+/artistofthemonth/featured-artist-yuki-fukunishi /artists/yuki-fukunishi 301
+/artistofthemonth/artist-of-the-month-adam-clithroe /artists/adam-clitheroe 301
+/artistofthemonth/* /artistofthemonth 301
+
+# Legacy Weebly pages -> closest modern equivalent.
+/ricohautohalf.html /795 301
+/canonautotele.html /canon_auto_tele 301
+/olympuspenee.html /olympuspeneereview 301
+/olympuspenf.html /oympus-pen-f 301
+/olympushalfframes.html /olympushalfframes-938779 301
+/olympushalfs.html /olympushalfframes-938779 301
+/olympuspend.html /olympushalfframes-938779 301
+/olympuspenoriginals.html /olympushalfframes-938779 301
+/camerareviews.html /shoot-kit 301
+/reviews.html /shoot-kit 301
+/generalhalfs.html /shoot-kit 301
+/otherhalfframes.html /shoot-kit 301
+/goldenhalf.html /shoot-kit 301
+/accessoryreviews.html /shoot-kit 301
+/filmreviews.html /shoot-kit 301
+/c--41-color-negative.html /top-3-color-films-for-half-frame 301
+/e-6-color-reversal-slide-film.html /shoot-kit 301
+/links.html /resources 301
+/generallinks.html /resources 301
+/halfframelinks.html /resources 301
+/archive.html /journal 301
+/articles.html /journal 301
+/hfc-lab.html /darkroom 301
 
 # NOTE: the extension-less vs .html duplicate (e.g. /agat18k vs
 # /agat18k.html both serving identical content) is NOT a _redirects fix
