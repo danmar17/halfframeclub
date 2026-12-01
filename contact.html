@@ -61,7 +61,7 @@
 </head>
 <body>
 <nav>
-  <a class="nav-logo" href="/"><img src="/images/hfc-logo.png" alt="Half Frame Club"></a>
+  <a class="nav-logo" href="/"><img src="/images/hfc-logo-160.png" alt="Half Frame Club"></a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
     <li><a href="/shoot-kit">Shoot &amp; Kit</a></li>
@@ -82,7 +82,7 @@
           <div class="method-icon">@</div>
           <div>
             <div class="method-label">Email</div>
-            <a class="method-value" href="mailto:halfframeclub@gmail.com">halfframeclub@gmail.com</a>
+            <a class="method-value" href="mailto:info@halfframeclub.com">info@halfframeclub.com</a>
             <div class="method-note">Best for project submissions and article pitches</div>
           </div>
         </div>
@@ -105,7 +105,7 @@
     <div class="form-title">Send a Message</div>
     <p class="form-sub">Use the form below for article pitches, project submissions, ideas, or just to say hello. Fields marked <span style="color:var(--gold)">*</span> are required.</p>
 
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form id="contact-form">
       <div class="form-row">
         <div class="form-group">
           <label class="form-label">First Name <span>*</span></label>
@@ -142,7 +142,7 @@
 </div>
 
 <footer>
-  <div class="footer-logo"><img src="/images/hfc-logo.png" alt="Half Frame Club"></div>
+  <div class="footer-logo"><img src="/images/hfc-logo-160.png" alt="Half Frame Club"></div>
   <ul class="footer-links">
     <li><a href="/">Home</a></li>
     <li><a href="/shoot-kit">Shoot &amp; Kit</a></li>
@@ -153,5 +153,15 @@
   <div class="footer-copy">© HFC 2026</div>
 </footer>
 <script src="/lightbox.js"></script>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var name = (f.first_name.value + ' ' + f.last_name.value).trim();
+  var subject = f.subject.value.trim() || 'Message from halfframeclub.com';
+  var body = f.message.value + '\n\n' + name + '\n' + f.email.value;
+  window.location.href = 'mailto:info@halfframeclub.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
 </body>
 </html>

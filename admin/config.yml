@@ -24,7 +24,7 @@ collections:
         file: "_data/homepage.json"
         fields:
           - { label: "Hero Headline", name: "hero_headline", widget: "string", default: "Shoot half. See more." }
-          - { label: "Hero Subtext", name: "hero_subtext", widget: "text", default: "A nine-year community dedicated to half frame film photography." }
+          - { label: "Hero Subtext", name: "hero_subtext", widget: "text", default: "A community dedicated to half frame film photography." }
           - label: "Featured Post 1"
             name: "featured_1"
             widget: "object"
@@ -59,7 +59,7 @@ collections:
         fields:
           - { label: "Site Name", name: "site_name", widget: "string", default: "Half Frame Club" }
           - { label: "Tagline", name: "tagline", widget: "string", default: "Half Frame Film Photography" }
-          - { label: "Contact Email", name: "email", widget: "string", default: "halfframeclub@gmail.com" }
+          - { label: "Contact Email", name: "email", widget: "string", default: "info@halfframeclub.com" }
           - { label: "Instagram Handle", name: "instagram", widget: "string", default: "@halfframeclub" }
           - { label: "Instagram URL", name: "instagram_url", widget: "string", default: "https://www.instagram.com/halfframeclub/" }
           - { label: "Footer Copyright", name: "copyright", widget: "string", default: "© HFC 2026" }
